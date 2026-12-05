@@ -33,7 +33,10 @@ If player clicks an object, they collect it, trigger the start of the game clock
 		+128 points for collecting 9th object
 		+256 each point for collecting 10 or more objects
 
-If 10 seconds pass and player does not collect subsequent object, 1 point is subtracted from score
+Passing time without scoring:
+A player can allow for 10 seconds of time to pass without scoring, without suffering a penalty of points reduction. However, if 10 seconds pass and a player does not collect any objects resulting in positive scoring, a points reduction mechanic is triggered and only stopped by the player scoring a positive point. 
+The points reduction mechanic begins with a penalty of 1 point subtracted from the player score per second, but the reduction rate doubles for every 
+10 points of score reduction.  
 
 If score drops to zero, game clock is reset to zero
 
